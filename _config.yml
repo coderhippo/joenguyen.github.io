@@ -23,8 +23,8 @@ email: joeenguyenn@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   This is my (Joe Nguyen) website where 
   where I post my projects and vent about life. Whether you're a recuriter or just a friend you are welcome to explore! Have Fun!
-baseurl: "welcome" # the subpath of your site, e.g. /blog
-url: "https://joenguyen.github.io" # the base hostname & protocol for your site, e.g. http://example.com
+baseurl: "/joenguyen.github.io" # the subpath of your site, e.g. /blog
+url: "https://coderhippo.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 github_username:  coderhippo
 
 # Build settings
