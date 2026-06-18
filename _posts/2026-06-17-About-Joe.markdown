@@ -12,7 +12,8 @@ My name is Joe (Joseph) Nguyen and I am currently an Economics and Data Science 
 
 **Me in Switzerland!:**
 
-<img src="/photos/IMG_0259.jpeg" alt="My Picture" style="max-width: 350px; height: auto; border-radius: 8px;">
+<img src="{{ site.baseurl }}/photos/IMG_0259.jpeg" alt="My Picture" style="width: 100%; height: auto; border-radius: 8px;">
+
 
 My hobbies include: 
  - Poker
