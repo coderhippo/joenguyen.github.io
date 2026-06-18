@@ -1,0 +1,90 @@
+---
+layout: post
+title:  "About Joe"
+date:   2026-06-17 22:07:14 -0400
+categories: jekyll update
+---
+(As of June 17th, 2026)
+
+Hi All! You're probably wondering - 'who is Joe?'... well this is here to explain everything to you. 
+
+My name is Joe (Joseph) Nguyen and I am currently an Economics and Data Science student at <span style="color: #07294D; font-weight: bold;">Drexel University</span> graduating in September 2026. I am currently looking for jobs *wink wink*!
+
+**Me in Switzerland!:**
+
+<img src="/photos/IMG_0259.jpeg" alt="My Picture" style="max-width: 350px; height: auto; border-radius: 8px;">
+
+My hobbies include: 
+ - Poker
+ - Eating 
+ - Traveling
+ - Bouldering
+ - Painting
+ 
+ I am very family oriented as I come from a family where my grandma birthed **13 children** - Crazy I know right!
+ I also love my friends shout out to all of you. Forever grateful to have such wonderful people in my life. (I'm trying to practice gratitude more!)
+
+<!-- PHOTO SLIDER START -->
+<div class="slider-container" style="position: relative; max-width: 450px; margin: auto; overflow: hidden; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.15);">
+  
+  <!-- Slide 1 (Active by default) -->
+  <div class="my-slide" id="slide1" style="display: block;">
+    <img src="/photos/IMG_0113.JPG" style="width: 100%; height: auto; display: block;">
+    <div style="background: rgba(0,0,0,0.6); color: white; padding: 8px; text-align: center; font-size: 14px;">Cool Cousins</div>
+  </div>
+
+  <!-- Slide 2 -->
+  <div class="my-slide" id="slide2" style="display: none;">
+    <img src="/photos/IMG_1733.jpeg" style="width: 100%; height: auto; display: block;">
+    <div style="background: rgba(0,0,0,0.6); color: white; padding: 8px; text-align: center; font-size: 14px;">Da Boys</div>
+  </div>
+
+  <!-- Slide 3 -->
+  <div class="my-slide" id="slide3" style="display: none;">
+    <img src="/photos/IMG_8206.jpeg" style="width: 100%; height: auto; display: block;">
+    <div style="background: rgba(0,0,0,0.6); color: white; padding: 8px; text-align: center; font-size: 14px;">Loving Parents and Roommates</div>
+  </div>
+
+  <!-- Slide 4 -->
+  <div class="my-slide" id="slide4" style="display: none;">
+    <img src="/photos/IMG_9297.jpeg" style="width: 100%; height: auto; display: block;">
+    <div style="background: rgba(0,0,0,0.6); color: white; padding: 8px; text-align: center; font-size: 14px;">Girls and Gays</div>
+  </div>
+
+  <!-- Navigation Buttons -->
+  <a onclick="moveSlide(-1)" style="cursor: pointer; position: absolute; top: 50%; left: 0; transform: translateY(-50%); padding: 16px; color: white; font-weight: bold; font-size: 20px; background: rgba(0,0,0,0.4); border-radius: 0 4px 4px 0; user-select: none; text-decoration: none;">&#10094;</a>
+  <a onclick="moveSlide(1)" style="cursor: pointer; position: absolute; top: 50%; right: 0; transform: translateY(-50%); padding: 16px; color: white; font-weight: bold; font-size: 20px; background: rgba(0,0,0,0.4); border-radius: 4px 0 0 4px; user-select: none; text-decoration: none;">&#10095;</a>
+</div>
+
+<!-- Carousel Clicking Logic -->
+<script>
+  let currentSlideIndex = 1;
+  const totalSlides = 4; // Updated to match your 4 new images
+
+  function moveSlide(direction) {
+    // Hide the current slide
+    document.getElementById('slide' + currentSlideIndex).style.display = 'none';
+    
+    // Calculate next slide index
+    currentSlideIndex += direction;
+    if (currentSlideIndex > totalSlides) { currentSlideIndex = 1; }
+    if (currentSlideIndex < 1) { currentSlideIndex = totalSlides; }
+    
+    // Show the new slide
+    document.getElementById('slide' + currentSlideIndex).style.display = 'block';
+  }
+</script>
+<!-- PHOTO SLIDER END -->
+
+<br>
+
+As for my career, I am currently looking into Data Analyst roles that focusing on Marketing or FP&A. Please click on Resume to see my past Co-ops and experience or Projects to see independent work I've done!
+
+
+One thing that is a very ambitious goal of mine is studying Quantum Computing. My long term goal is to work for a few years in corporate while independently studying Physics until I save up enough money to sustain myself during Research years and hopefully a PHD. I believe that the next step will be Quantum Computing to further AI capabilities but personally, I need to build the foundation for myself before I jump into it. 
+
+Hope that explains my life a little bit! More to come...
+
+[jekyll-docs]: https://jekyllrb.com/docs/home
+[jekyll-gh]:   https://github.com/jekyll/jekyll
+[jekyll-talk]: https://talk.jekyllrb.com/
