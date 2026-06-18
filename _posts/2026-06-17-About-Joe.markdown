@@ -29,25 +29,25 @@ My hobbies include:
   
   <!-- Slide 1 (Active by default) -->
   <div class="my-slide" id="slide1" style="display: block;">
-    <img src="/photos/IMG_0113.JPG" style="width: 100%; height: auto; display: block;">
+    <img src="{{ site.baseurl }}/photos/IMG_0113.JPG" style="width: 100%; height: auto; display: block;">
     <div style="background: rgba(0,0,0,0.6); color: white; padding: 8px; text-align: center; font-size: 14px;">Cool Cousins</div>
   </div>
 
   <!-- Slide 2 -->
   <div class="my-slide" id="slide2" style="display: none;">
-    <img src="/photos/IMG_1733.jpeg" style="width: 100%; height: auto; display: block;">
+    <img src="{{ site.baseurl }}/photos/IMG_1733.jpeg" style="width: 100%; height: auto; display: block;">
     <div style="background: rgba(0,0,0,0.6); color: white; padding: 8px; text-align: center; font-size: 14px;">Da Boys</div>
   </div>
 
   <!-- Slide 3 -->
   <div class="my-slide" id="slide3" style="display: none;">
-    <img src="/photos/IMG_8206.jpeg" style="width: 100%; height: auto; display: block;">
+    <img src="{{ site.baseurl }}/photos/IMG_8206.jpeg" style="width: 100%; height: auto; display: block;">
     <div style="background: rgba(0,0,0,0.6); color: white; padding: 8px; text-align: center; font-size: 14px;">Loving Parents and Roommates</div>
   </div>
 
   <!-- Slide 4 -->
   <div class="my-slide" id="slide4" style="display: none;">
-    <img src="/photos/IMG_9297.jpeg" style="width: 100%; height: auto; display: block;">
+    <img src="{{ site.baseurl }}/photos/IMG_9297.jpeg" style="width: 100%; height: auto; display: block;">
     <div style="background: rgba(0,0,0,0.6); color: white; padding: 8px; text-align: center; font-size: 14px;">Girls and Gays</div>
   </div>
 
